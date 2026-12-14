@@ -1,0 +1,8 @@
+@'
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+'@ | Set-Content -Path .gitignore -Encoding utf8
